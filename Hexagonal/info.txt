@@ -1,0 +1,2 @@
+Para Correr el backen go run ./cmd/api/main.go
+
